@@ -1,0 +1,51 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background-color: #e0e0e0;
+    font-family: Arial, sans-serif;
+}
+
+.stopwatch {
+    background-color: #4a7c4a; /* Match your image green */
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    color: #123d12;
+    text-align: center;
+    padding: 20px;
+}
+
+.stopwatch h1 {
+    margin: 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.time {
+    font-size: 48px;
+    font-weight: bold;
+    margin: 20px 0;
+}
+
+.controls button {
+    display: block;
+    margin: 5px 0;
+    padding: 8px 20px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #123d12;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.controls button:hover {
+    text-decoration: underline;
+}
